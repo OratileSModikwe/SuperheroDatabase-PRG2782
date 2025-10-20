@@ -1,0 +1,22 @@
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\bin\Debug\Superheropp.exe.config
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\bin\Debug\Superheropp.exe
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\bin\Debug\Superheropp.pdb
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.csproj.AssemblyReference.cache
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.Properties.Resources.resources
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.csproj.GenerateResource.cache
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.csproj.CoreCompileInputs.cache
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.exe
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.pdb
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\Superheropp.exe.config
+C:\Users\Sir_Xclusiv3\Desktop\PRG271 PROJECT\Superheropp\Superheropp\obj\Debug\SuperheroApp.MainForm.resources
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\bin\Debug\Superheropp.exe.config
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\bin\Debug\Superheropp.exe
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\bin\Debug\Superheropp.pdb
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.csproj.AssemblyReference.cache
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.exe.config
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\SuperheroApp.MainForm.resources
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.Properties.Resources.resources
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.csproj.GenerateResource.cache
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.csproj.CoreCompileInputs.cache
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.exe
+C:\Users\Sir_Xclusiv3\Desktop\PRG272 PROJECT\SuperherApp Project\Superherapp\obj\Debug\Superheropp.pdb
